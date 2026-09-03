@@ -20,6 +20,14 @@ When asked to change the site, begin with these assumptions unless told otherwis
 - `archive.html` links to older competition sites
 - edits should usually preserve old year folders unless the task explicitly mentions them
 
+## Current known state
+
+- the repository root is the live **2027** site
+- `2026/` is the newest archived snapshot of the previous live site
+- root `archive.html` links to `2026/`, `2025/`, `2024/`, and `2023/`
+- `winners.html` in the root includes 2026 as the newest previous winners section
+
+
 ## Common tasks and where to work
 
 ### Update current year content

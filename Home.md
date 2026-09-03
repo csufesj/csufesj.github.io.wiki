@@ -14,8 +14,8 @@ It is written to help future contributors and LLMs understand the repository qui
 ## Fast facts
 
 - The website is hosted with **GitHub Pages** from the repository root.
-- The **current live site** lives in the root folder.
-- Folders named by year such as `2023/`, `2024/`, and `2025/` contain archived copies of earlier competition sites.
+- The **current live site** lives in the root folder and is currently the 2027 competition site.
+- Folders named by year such as `2023/`, `2024/`, `2025/`, and `2026/` contain archived copies of earlier competition sites.
 - `archive.html` in the root links users to older competition years.
 - Shared assets are primarily kept in `images/` and styling is centered around `esj.css`.
 

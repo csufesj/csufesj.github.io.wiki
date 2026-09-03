@@ -33,11 +33,11 @@ Important root HTML pages:
 - `contact.html` - contact information
 - `archive.html` - hub for older competitions
 
-In practice, if someone says "update the website," they usually mean editing the root pages.
+In practice, if someone says "update the website," they usually mean editing the root pages. At the moment, the root is the live 2027 site and `2026/` is the newest archived snapshot.
 
 ## Year folders = archived competition sites
 
-Folders such as `2023/`, `2024/`, and `2025/` are archived versions of past competition websites.
+Folders such as `2023/`, `2024/`, `2025/`, and `2026/` are archived versions of past competition websites.
 
 Each year folder is generally a **self-contained snapshot** with its own copies of the main pages, often including:
 
@@ -61,6 +61,7 @@ These folders are meant to preserve what that year's site looked like rather tha
 
 Its job is to link from the current site to archived yearly sites such as:
 
+- `2026/index.html`
 - `2025/index.html`
 - `2024/index.html`
 - `2023/index.html`
