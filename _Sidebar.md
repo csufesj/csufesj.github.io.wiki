@@ -1,7 +1,10 @@
 ## Navigation
 
 - [[Home]]
-- [Website](https://csufesj.github.io/)
+- [[Repository-Structure]]
+- [[LLM-Working-Guide]]
+- [Live site](https://csufesj.github.io/)
+- [Archive page](https://csufesj.github.io/archive.html)
 - [About](https://csufesj.github.io/about.html)
 - [Competition](https://csufesj.github.io/compete.html)
 - [Prize](https://csufesj.github.io/prize.html)

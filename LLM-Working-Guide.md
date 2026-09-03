@@ -1,0 +1,95 @@
+# LLM Working Guide
+
+## Goal of this page
+
+This page is for future LLM sessions and human maintainers who want to make targeted edits quickly.
+
+The repository is simple once the structure is known:
+
+- root = current live site
+- year folders = archived older sites
+- `archive.html` = public archive navigation page
+
+## Best starting assumptions
+
+When asked to change the site, begin with these assumptions unless told otherwise:
+
+- the live GitHub Pages site is in the repository root
+- the current landing page is `index.html`
+- previous yearly versions are stored in folders named by year
+- `archive.html` links to older competition sites
+- edits should usually preserve old year folders unless the task explicitly mentions them
+
+## Common tasks and where to work
+
+### Update current year content
+
+Usually edit one or more of:
+
+- `index.html`
+- `about.html`
+- `compete.html`
+- `prize.html`
+- `team.html`
+- `mentor.html`
+- `winners.html`
+- `contact.html`
+
+### Roll over to a new competition year
+
+Typical workflow:
+
+1. keep the previous live site as a snapshot in a new year folder
+2. update the root pages for the new year
+3. update visible year references in titles, headings, and nav text
+4. update forms, dates, sponsors, winners, and announcements as needed
+5. add the newly archived year to root `archive.html`
+
+### Update archive access
+
+Edit root `archive.html` when adding or changing links to older competitions.
+
+### Update styling or shared assets
+
+Check:
+
+- `esj.css`
+- `images/`
+- PDFs in the root if the content is downloadable event material
+
+## Repo-specific cautions
+
+- Navbar content is repeated across multiple HTML files, so navigation changes usually need to be applied in several places.
+- Archived year folders are intentionally historical; avoid broad refactors across all years unless explicitly requested.
+- Some content is hardcoded, including forms and external links.
+- The root homepage may include temporary announcement blocks, winner sections, or registration links that change each cycle.
+
+## Good prompts for future LLMs
+
+### Site understanding prompt
+
+"Read the wiki pages `Repository-Structure` and `LLM-Working-Guide`, then update only the current live site in the repository root. Do not modify archived year folders unless needed."
+
+### New year rollover prompt
+
+"Prepare the site for the next ESJ competition year. Preserve the previous site in a new year folder, update the root pages for the new year, and add the archived year to `archive.html`."
+
+### Archive-only prompt
+
+"Update only `archive.html` so the archive page links to all past competition years in chronological order."
+
+### Styling prompt
+
+"Adjust the shared live-site styling in `esj.css` and update any root pages affected by that styling change. Leave archived year folders unchanged unless they depend on the same asset."
+
+## Recommended editing strategy
+
+1. Identify whether the task targets the root live site, archived yearly folders, or the archive navigation page.
+2. Read only the relevant pages first.
+3. Preserve historical year folders by default.
+4. Verify links between root pages and `archive.html` after changes.
+5. If a task mentions "the current website" or "main page," prioritize the repository root.
+
+## One-sentence repo summary
+
+This repository hosts the current ESJ website from the root, stores older yearly sites in year-named folders, and uses `archive.html` as the main page for linking to past competitions.

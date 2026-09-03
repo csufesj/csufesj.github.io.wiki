@@ -1,35 +1,26 @@
 # Engineering Social Justice Wiki
 
-Welcome to the wiki for the [Engineering Social Justice website](https://csufesj.github.io/).
+This wiki is the fast-start guide for working on the [Engineering Social Justice website](https://csufesj.github.io/).
 
-This space can be used to document site content, annual updates, organizer notes, and competition operations.
+It is written to help future contributors and LLMs understand the repository quickly without re-reading the entire site.
 
-## Quick links
+## Start here
 
-- Website home: https://csufesj.github.io/
-- About: https://csufesj.github.io/about.html
-- Competition: https://csufesj.github.io/compete.html
-- Prize: https://csufesj.github.io/prize.html
-- Teams: https://csufesj.github.io/team.html
-- Mentoring: https://csufesj.github.io/mentor.html
-- Previous Winners: https://csufesj.github.io/winners.html
-- Contact: https://csufesj.github.io/contact.html
+- [[Repository-Structure]]
+- [[LLM-Working-Guide]]
+- [Live site](https://csufesj.github.io/)
+- [Archive page](https://csufesj.github.io/archive.html)
 
-## About ESJ
+## Fast facts
 
-The Engineering Social Justice Competition at California State University, Fullerton is an annual competition that invites students to address real-world social justice challenges using engineering and computer science.
+- The website is hosted with **GitHub Pages** from the repository root.
+- The **current live site** lives in the root folder.
+- Folders named by year such as `2023/`, `2024/`, and `2025/` contain archived copies of earlier competition sites.
+- `archive.html` in the root links users to older competition years.
+- Shared assets are primarily kept in `images/` and styling is centered around `esj.css`.
 
-The project is funded by the Scott-Jewett Fund for Student Success and Innovation and is sponsored by Southern California Edison.
+## Recommended use of this wiki
 
-## Contact
+Read `Repository-Structure` first to understand how the site is organized.
 
-- Email: [csuf.esj@gmail.com](mailto:csuf.esj@gmail.com)
-- Instagram: [@csuf_esj](https://instagram.com/csuf_esj)
-- Discord: https://discord.gg/Vrg9aeU8mb
-
-## Suggested next pages
-
-- Organizer onboarding
-- Annual website update checklist
-- Competition timeline
-- Asset and branding guide
+Read `LLM-Working-Guide` before asking an LLM to make changes, especially for yearly rollovers, archive updates, and content edits.
