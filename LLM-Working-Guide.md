@@ -43,6 +43,12 @@ Usually edit one or more of:
 - `winners.html`
 - `contact.html`
 
+Homepage note:
+
+- the root homepage news section keeps a hidden chronological source list and renders only the last 3 items
+- when adding or editing news cards, keep the source list ordered by date from earliest to latest so the displayed cards stay correct
+- each visible news item should include a sortable `data-news-date` value in `YYYY-MM-DD` format
+
 ### Roll over to a new competition year
 
 Typical workflow:
@@ -71,6 +77,7 @@ Check:
 - Archived year folders are intentionally historical; avoid broad refactors across all years unless explicitly requested.
 - Some content is hardcoded, including forms and external links.
 - The root homepage may include temporary announcement blocks, winner sections, or registration links that change each cycle.
+- The root homepage news cards are intentionally filtered in the page script; preserve the hidden source list when updating announcements unless the pattern is intentionally being replaced.
 
 ## Good prompts for future LLMs
 
