@@ -45,7 +45,8 @@ Usually edit one or more of:
 
 Homepage note:
 
-- the root homepage news section keeps a hidden chronological source list and renders only the last 3 items
+- the root homepage news section keeps a hidden chronological source list and renders the last 3 items by default
+- the homepage includes a `View all news` link to `news.html` for the full chronological list
 - when adding or editing news cards, keep the source list ordered by date from earliest to latest so the displayed cards stay correct
 - each visible news item should include a sortable `data-news-date` value in `YYYY-MM-DD` format
 
@@ -71,6 +72,13 @@ Check:
 - `images/`
 - PDFs in the root if the content is downloadable event material
 
+Footer layout note:
+
+- the live root pages use shared `body` and `main` layout rules in `esj.css` so short pages keep the footer at the bottom of the viewport
+- prefer the shared layout approach over manual footer spacing hacks
+- avoid reintroducing old footer-only spacing helpers such as `id="viewheight"`
+- if one page still needs a little more breathing room above the footer, add small padding to that page's content block instead of changing the footer itself
+
 ## Repo-specific cautions
 
 - Navbar content is repeated across multiple HTML files, so navigation changes usually need to be applied in several places.
@@ -78,6 +86,7 @@ Check:
 - Some content is hardcoded, including forms and external links.
 - The root homepage may include temporary announcement blocks, winner sections, or registration links that change each cycle.
 - The root homepage news cards are intentionally filtered in the page script; preserve the hidden source list when updating announcements unless the pattern is intentionally being replaced.
+- The live root site no longer relies on the old footer spacing hack; keep footer placement in shared layout rules and use page-level spacing only for local visual polish.
 
 ## Good prompts for future LLMs
 
